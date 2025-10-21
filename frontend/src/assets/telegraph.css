@@ -1,0 +1,210 @@
+html, body { height: 100%; margin: 0; }
+
+body {
+    background: #2b2b2b;
+    color: #ddd;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.no-transition * { transition: none !important; } /* 테마 전환 순간 사용 */
+
+.wrap { display: grid; gap: 12px; }
+.stage {
+    position: relative;
+    width: min(600px, 92vw);
+    height: min(600px, 92vw);
+}
+
+.stage {
+    position: relative;
+    width: 600px;
+    height: 600px;
+}
+
+.stage svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* 다이얼 스타일 */
+.dial .dial-ring {
+    stroke: #8d8d8d;
+    stroke-width: 25px;
+    fill: none;
+}
+
+.dial .dial-inner {
+    stroke: #8d8d8d;
+    stroke-width: 15px;
+    fill: none;
+}
+
+.dial .dial-center {
+    fill: #f7b52c;
+}
+
+.dial-line {
+    stroke: #8d8d8d;
+    stroke-width: 1px;
+}
+
+/* 안쪽 포인터 */
+.needle.inner .inner-circle {
+    fill: #31e8d9;
+}
+
+.needle.inner .inner-ring {
+    fill: none;
+    stroke: #8d8d8d;
+    stroke-width: 23px;
+}
+
+.needle.inner .inner-arrow {
+    fill: #8d8d8d;
+    stroke: #31e8d9;
+    stroke-width: 6px;
+    stroke-miterlimit: 10;
+}
+
+/* 바깥 포인터 */
+.needle.outer .outer-shape {
+    fill: #fff;
+    stroke: #31e8d9;
+    stroke-width: 25px;
+    stroke-miterlimit: 10;
+}
+
+.needle.inner {
+    top: 50%;
+    left: 50%;
+    width: 237px;
+    height: 237px;
+    transform: translate(-50%, -50%) rotate(0deg);
+    transform-origin: center center;
+}
+
+.needle.outer {
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%);
+}
+
+/* 제어 UI */
+.control {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.control span {
+    font-size: 16px;
+}
+
+.control button {
+    padding: 8px 12px;
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    color: #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.control button:hover {
+    background: #202020;
+}
+
+/* 텍스트 관련 */
+.dial-text {
+    fill: #8d8d8d;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    pointer-events: none;
+}
+
+.dial-text.stop {
+    font-size: 30px;
+}
+
+/* 라이트 모드 */
+body.light {
+    background: #fff;
+    color: #222;
+}
+
+.light .dial .dial-ring,
+.light .dial .dial-inner {
+    stroke: #96a2ff;
+}
+
+.light .dial-line {
+    stroke: #96a2ff;
+    stroke-width: 1px;
+}
+
+.light .needle.outer .outer-shape {
+    fill: #fff;
+    stroke: #706bff;
+}
+
+.light .dial .dial-center,
+.light .needle.inner .inner-circle {
+    fill: #706bff;
+}
+
+.light .needle.inner .inner-ring {
+    stroke: #9ea9fc;
+}
+
+.light .needle.inner .inner-arrow {
+    stroke: #706bff;
+}
+
+.light .dial-text {
+    fill: #7c8cbd;
+}
+
+.control button {
+    transition: background 0.2s ease-in-out;
+}
+
+.dial-text.stop.hover-stop {
+    fill: #ff4444;
+}
+
+/* STOP 강조 */
+
+/* 다크 */
+.dial-text.d-text.hover-d {
+    fill: #3da9ff;
+}
+
+/* 왼쪽 D 강조 */
+.dial-text.r-text.hover-r {
+    fill: #ff9933;
+}
+
+/* 오른쪽 R 강조 */
+.dial-text.hover-normal {
+    fill: #e0e0e0;
+}
+
+/* 일반 강조 */
+
+body.light .dial-text.d-text.hover-d {
+    fill: #ffad00;
+}
+
+body.light .dial-text.r-text.hover-r {
+    fill: #da33ff;
+}
+
+body.light .dial-text.hover-normal {
+    fill: #00188f;
+}

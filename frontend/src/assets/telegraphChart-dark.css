@@ -1,0 +1,51 @@
+/* body.dark가 있을 때만 적용 */
+body.dark .c3-axis path,
+body.dark .c3-axis line {
+    stroke: #696969;
+}
+
+body.dark .c3-axis text {
+    fill: #c4c4c4;
+    font-size: 11px;
+}
+
+body.dark .c3-line {
+    stroke: #2f4948 !important;
+    stroke-width: 1;
+}
+
+body.dark .c3-circle {
+    fill: none;
+    stroke: #31e8d9;
+}
+
+body.dark .c3-circle._expanded_ {
+    stroke: #f7b52c;
+}
+
+body.dark .c3-xgrid-focus {
+    display: none !important;
+}
+
+body.dark .c3-ygrid line,
+body.dark .c3-xgrid line {
+    stroke: #333;
+}
+
+body.dark .c3-legend-item text {
+    fill: #c5c5c5;
+}
+
+body.dark .c3-tooltip {
+    background: rgba(20, 20, 20, .9);
+    border: 1px solid #333;
+    color: #ddd;
+}
+
+body.dark .c3-tooltip th {
+    color: #ffffff;
+}
+
+body.dark .c3-tooltip td {
+    color: #424242;
+}

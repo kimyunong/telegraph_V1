@@ -1,0 +1,43 @@
+/* body.light가 있을 때만 적용 */
+body.light .c3-axis path,
+body.light .c3-axis line {
+    stroke: #9b9c9d;
+}
+
+body.light .c3-axis text {
+    fill: #393965;
+    font-size: 11px;
+}
+
+body.light .c3-line {
+    stroke: #b5cfff !important;
+    stroke-width: 1;
+}
+
+body.light .c3-circle {
+    fill: none;
+    stroke: #3196e8;
+
+}
+
+body.light .c3-circle._expanded_ {
+    fill: none;
+    stroke: #00dbff;
+
+}
+
+body.light .c3-xgrid-focus {
+    display: none !important;
+}
+
+body.light .c3-legend-item text {
+    fill: #2a5b7e;
+}
+
+body.light .c3-tooltip th {
+    color: #2f2f2f;
+}
+
+body.light .c3-tooltip td {
+    color: #2f2f2f;
+}

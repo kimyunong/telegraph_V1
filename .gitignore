@@ -1,0 +1,50 @@
+############################
+# Root Monorepo (.gitignore)
+############################
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+*.log
+
+# --- IDE ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# --- Global build outputs ---
+/**/build/
+/**/out/
+/**/.gradle/
+/**/bin/
+/**/dist/
+/**/node_modules/
+/**/.vite/
+/**/.eslintcache
+
+# --- Gradle wrapper: keep it! ---
+!backend/gradle/wrapper/gradle-wrapper.jar
+!backend/gradle/wrapper/gradle-wrapper.properties
+!backend/gradlew
+!backend/gradlew.bat
+
+# --- Backend secrets ---
+backend/src/main/resources/application.properties
+backend/src/main/resources/*.secrets
+backend/*.env
+backend/.env
+backend/.env.*
+
+# --- Frontend secrets ---
+frontend/.env
+frontend/.env.*
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+
+# --- Misc cache ---
+**/.cache/
+**/tmp/
+**/logs/

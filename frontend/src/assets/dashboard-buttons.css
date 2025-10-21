@@ -1,0 +1,116 @@
+/* 버튼 공통 */
+:root {
+    --btn-radius: 10px;
+    --btn-shadow: 0 4px 12px rgba(0,0,0,.08);
+    --gap: 8px;
+
+    --c-bg: #ffffff;
+    --c-fg: #0f172a;
+    --c-border: #e5e7eb;
+
+    --c-pr-bg: linear-gradient(180deg, #3b82f6, #2563eb);
+    --c-pr-fg: #ffffff;
+
+    --c-ghost-bg: rgba(15, 23, 42, 0.04);
+    --c-ghost-fg: #0f172a;
+
+    --c-danger-bg: linear-gradient(180deg, #f65322, #ff661f);
+    --c-danger-fg: #ffffff;
+}
+
+body.dark {
+    --c-bg: #0b1220;
+    --c-fg: #e5e7eb;
+    --c-border: #1e293b;
+
+    --c-ghost-bg: rgba(229, 231, 235, 0.06);
+    --c-ghost-fg: #e5e7eb;
+}
+
+/* 툴바 레이아웃 */
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: var(--gap);
+    flex-wrap: wrap;
+}
+
+/* 버튼 베이스 */
+.btn {
+    appearance: none;
+    border: 1px solid transparent;
+    border-radius: var(--btn-radius);
+    padding: 10px 12px;
+    font-size: 11px;
+    font-weight: 550;
+    line-height: 1;
+    cursor: pointer;
+    user-select: none;
+    transition: transform .08s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease, opacity .2s ease;
+    box-shadow: var(--btn-shadow);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: .2px;
+    background: var(--c-ghost-bg);
+    color: var(--c-ghost-fg);
+    border-color: var(--c-border);
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* 프라이머리 */
+.btn-primary {
+    background: var(--c-pr-bg);
+    color: var(--c-pr-fg);
+    border-color: transparent;
+}
+.btn-primary:hover { filter: brightness(1.05); }
+.btn-primary:focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
+
+/* 고스트(투명) */
+.btn-ghost {
+    background: var(--c-ghost-bg);
+    color: var(--c-ghost-fg);
+}
+.btn-ghost:hover { background: rgba(99,102,241,.12); }
+.btn-ghost:focus-visible { outline: 2px solid rgba(99,102,241,.5); outline-offset: 2px; }
+
+/* 위험(삭제) */
+.btn-danger {
+    background: var(--c-danger-bg);
+    color: var(--c-danger-fg);
+    border-color: transparent;
+}
+.btn-danger:hover { filter: brightness(1.05); }
+.btn-danger:focus-visible { outline: 2px solid #fecaca; outline-offset: 2px; }
+
+/* 아이콘 크기 통일 */
+.btn .i {
+    font-size: 16px;
+    line-height: 0;
+}
+
+/* 툴바 분리선 느낌 */
+.toolbar-sep {
+    width: 1px;
+    height: 28px;
+    background: var(--c-border);
+    margin: 0 4px;
+}
+
+.grid-stack-item-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
